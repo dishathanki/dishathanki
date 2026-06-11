@@ -1,58 +1,58 @@
 <h1 align="center">Hi there, I'm Disha Thanki 👋</h1>
+
 <p align="center">
   🎓 Student &nbsp;|&nbsp; 💻 Web Developer &nbsp;|&nbsp; 🤖 ML Enthusiast &nbsp;|&nbsp; ☕ Java Learner
 </p>
+
 <p align="center">
   Eager to learn, build, and collaborate on meaningful projects!
 </p>
 
-🙋‍♀️ About Me
+## 🙋‍♀️ About Me
 
+- 🌱 I'm currently learning **Web Development, Python, Machine Learning & Java**
+- 🤝 I'm looking to **collaborate** on projects related to Web, Python, ML, and Java
+- 💡 I enjoy turning ideas into real-world solutions through code
+- 🚀 Always excited to take on new challenges and grow with amazing people
+- 📬 Reach out if you'd like to build something together!
 
-🌱 I'm currently learning Web Development, Python, Machine Learning & Java
-🤝 I'm looking to collaborate on projects related to Web, Python, ML, and Java
-💡 I enjoy turning ideas into real-world solutions through code
-🚀 Always excited to take on new challenges and grow with amazing people
-📬 Reach out if you'd like to build something together!
+## 🛠️ Tech Stack
 
+**Languages**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-🛠️ Tech Stack
+**Web & Frameworks**
 
-Languages
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white
-https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black
-https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white
-https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white
+**Machine Learning & Data**
 
-Web & Frameworks
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
+**Tools**
 
-Machine Learning & Data
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white
-https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white
-https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white
-
-Tools
-
-https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
-https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
-https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white
-
-📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dishathanki&show_icons=true&theme=tokyonight&hide_border=true" alt="Disha's GitHub Stats" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dishathanki&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="40%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=dishathanki&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dishathanki&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
 </p>
 
-🤝 Let's Connect & Collaborate!
+## 🤝 Let's Connect & Collaborate!
 
-I'm always open to collaborating on Web, Python, Machine Learning, and Java projects.
+I'm always open to collaborating on **Web, Python, Machine Learning, and Java** projects.  
 Whether you're a fellow student or an experienced dev — let's build something awesome! 🚀
 
 <p align="left">
@@ -63,4 +63,5 @@ Whether you're a fellow student or an experienced dev — let's build something 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dishathanki&color=blueviolet&style=flat-square" alt="Profile Views"/>
 </p>
+
 <p align="center">✨ <i>"The best way to learn is to build."</i> ✨</p>
